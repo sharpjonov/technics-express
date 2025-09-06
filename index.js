@@ -1,6 +1,7 @@
 const express = require("express");
 const app = express();
-const PORT = 1337;
+
+const PORT = process.env.PORT || 5000;
 
 app.get("/technics", (req, res) => {
   res.json([
